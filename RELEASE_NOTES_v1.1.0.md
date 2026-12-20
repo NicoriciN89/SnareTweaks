@@ -11,7 +11,7 @@ First release. Snares work anywhere outdoors, and where you put them matters.
 - Look at a snare to see how good the place is, the chance and the time to the next check
 - Every rule can be changed or turned off. The menu is in all languages of the game
 
-Ptarmigans need the Far Territory expansion. That part is not tested with the expansion yet.
+Ptarmigans need the Far Territory expansion.
 
 ## Install
 Extract the zip into the game folder, so that `SnareTweaks.dll` ends up in `Mods`. Do not use it together with other mods that change snares, such as Trapline.

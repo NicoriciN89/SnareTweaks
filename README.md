@@ -13,7 +13,7 @@ A MelonLoader mod for The Long Dark that makes a trapline worth walking: snares 
 - **Check them.** A catch left for a full day or more while you are in another region can be taken by predators.
 - **Watch the sky.** Crows circle over a snare that has caught something. Not at night, in snow or in strong wind.
 - **Learn.** Each catch you come for adds to your experience in this game: more catches, fewer broken snares.
-- **Ptarmigans** get caught away from rabbit grounds, if you have the Far Territory expansion. This part is not tested with the expansion yet.
+- **Ptarmigans** get caught away from rabbit grounds, if you have the Far Territory expansion.
 - **Look at a snare** to see how good the place is, the chance and the time to the next check.
 
 Checks missed while you are in another region are made up when you return. The Expert Trapper feat still adds its bonus.
